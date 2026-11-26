@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEBULA OS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m15.8 15.8 4.4 4.4"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.1"/><path d="M19.1 14.4a1.6 1.6 0 0 0 .32 1.77l.06.06-2.55 2.55-.06-.06a1.6 1.6 0 0 0-1.77-.32 1.6 1.6 0 0 0-.97 1.47V20.1h-3.6v-.09a1.6 1.6 0 0 0-.97-1.47 1.6 1.6 0 0 0-1.77.32l-.06.06-2.55-2.55.06-.06a1.6 1.6 0 0 0 .32-1.77 1.6 1.6 0 0 0-1.47-.97H3.9v-3.6h.09a1.6 1.6 0 0 0 1.47-.97 1.6 1.6 0 0 0-.32-1.77l-.06-.06 2.55-2.55.06.06a1.6 1.6 0 0 0 1.77.32 1.6 1.6 0 0 0 .97-1.47V3.9h3.6v.09a1.6 1.6 0 0 0 .97 1.47 1.6 1.6 0 0 0 1.77-.32l.06-.06 2.55 2.55-.06.06a1.6 1.6 0 0 0-.32 1.77 1.6 1.6 0 0 0 1.47.97h.09v3.6h-.09a1.6 1.6 0 0 0-1.47.97Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 8.5a15 15 0 0 1 19 0M5.8 12a10 10 0 0 1 12.4 0M9.2 15.4a5 5 0 0 1 5.6 0"/><circle cx="12" cy="19" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2.5" y="7" width="17" height="10" rx="2"/><path d="M22 10v4"/><path d="M5.5 10h8v4h-8z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l-1.2 12H5.2L4 8Z"/><path d="M8.4 8.4V6.2a3.6 3.6 0 0 1 7.2 0v2.2"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.5 18.5 18.5M18.5 5.5 5.5 18.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l.9 13h9.2l.9-13"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.2" y="4" width="17.6" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m4 17 5-5 3.5 3.5 3-3L20 18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.2h6.2l2 2.2H21v10.2H3V7.2Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.7 12h16.6M12 3.5c2.3 2.3 3.4 5.2 3.4 8.5S14.3 18.2 12 20.5C9.7 18.2 8.6 15.3 8.6 12S9.7 5.8 12 3.5Z"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.5h3.3L12 5.5v13l-4.7-4H4v-5Z"/><path d="M15.4 9a4 4 0 0 1 0 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.4 19 12 8 18.6V5.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11M7.8 10.8 12 15l4.2-4.2M4.5 17v2.5h15V17"/></symbol>
+  </svg>
+
+  <!-- Главная -->
+  <div class="dashboard" id="dashboard">
+    <!-- Атмосфера: размытый арт активной игры, Crossfade между слоями -->
+    <div id="dynamic-bg" class="dynamic-bg" aria-hidden="true">
+      <div class="atm-layer" id="atmA"></div>
+      <div class="atm-layer" id="atmB"></div>
+      <div class="atm-shade"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__user">
+        <div class="avatar" id="avatar">P</div>
+        <span class="topbar__name" data-i18n="topbar.user">PLAYER 01</span>
+      </div>
+      <div class="topbar__tools">
+        <button class="top-icon" data-tool="add" data-i18n-title="action.add" title="Добавить игру"><svg><use href="#i-plus"/></svg></button>
+        <button class="top-icon" data-tool="search" title="Поиск"><svg><use href="#i-search"/></svg></button>
+        <input class="search-input" id="searchInput" type="text" autocomplete="off" />
+        <button class="top-icon" data-tool="settings" title="Настройки"><svg><use href="#i-gear"/></svg></button>
+        <button class="top-icon" data-tool="profile" title="Профиль"><svg><use href="#i-user"/></svg></button>
+        <span class="clock" id="clock">--:--</span>
+        <span class="top-icon top-icon--static"><svg><use href="#i-wifi"/></svg></span>
+        <span class="top-icon top-icon--static"><svg><use href="#i-battery"/></svg></span>
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab is-active" data-tab="games">Games</button>
+      <button class="tab" data-tab="media">Media</button>
+      <button class="tab" data-tab="profile">Profile</button>
+    </nav>
+
+    <!-- Центр: 3D cover flow -->
+    <div class="stage" id="stage">
+      <div class="game-row" id="gameRow"></div>
+      <div class="active-title" id="activeTitle"></div>
+    </div>
+
+    <!-- Плоские системные иконки справа -->
+    <aside class="system-rail" id="systemRail" aria-label="Системные действия"></aside>
+
+    <!-- Подсказки кнопок геймпада: не кликабельные, только отображение действия -->
+    <div class="action-bar" id="actionBar" aria-hidden="true">
+      <div class="action"><span class="pad">✕</span><span id="actionPrimary">Запустить</span></div>
+      <div class="action"><span class="pad">○</span><span id="actionDetails">Информация</span></div>
+      <div class="action"><span class="pad">△</span><span id="actionOptions">Настройки</span></div>
+    </div>
+  </div>
+
+  <!-- Загрузка системы -->
+  <div id="boot" class="boot">
+    <div class="boot__center">
+      <div class="boot__mark"><span></span></div>
+      <div class="boot__word">NEBULA OS</div>
+      <div class="boot__subtitle" id="bootSubtitle">ИГРОВАЯ СИСТЕМА</div>
+    </div>
+    <div class="boot__bottom">
+      <div class="boot__phase" id="bootPhase">ИНИЦИАЛИЗАЦИЯ</div>
+      <div class="boot__track"><div class="boot__fill" id="bootFill"></div></div>
+    </div>
+  </div>
+
+  <!-- Загрузка игры -->
+  <div id="loading" class="loading is-hidden">
+    <div class="loading__ring"></div>
+    <div class="loading__label" data-i18n="loading.label">ЗАГРУЗКА</div>
+    <h2 id="loadingTitle"></h2>
+    <div class="loading__track"><div class="loading__fill" id="loadingFill"></div></div>
+    <div class="loading__meta"><span id="loadingPercent">0%</span><span id="loadingPhase"></span></div>
+    <div class="loading__hint"><span class="pad pad--small">○</span><span data-i18n="loading.hint">отмена</span></div>
+  </div>
+
+  <!-- Настройки -->
+  <section class="panel" id="settingsPanel">
+    <div class="panel__head">
+      <h1 data-i18n="settings.title">Настройки</h1>
+      <button class="panel__close" id="settingsClose"><span class="pad pad--small">○</span><span data-i18n="common.close">Закрыть</span></button>
+    </div>
+    <div class="panel__body">
+      <div class="setting-row">
+        <div><b data-i18n="settings.language">Язык интерфейса</b><small data-i18n="settings.languageHint">Русский и английский</small></div>
+        <div class="segmented" id="settingsLang"><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+      </div>
+      <div class="setting-row">
+        <div><b data-i18n="settings.soundEnabled">Звук интерфейса</b><small data-i18n="settings.soundHint">Синтезируется системой</small></div>
+        <label class="switch"><input type="checkbox" id="soundToggle" /><span></span></label>
+      </div>
+      <div class="setting-row">
+        <div><b data-i18n="settings.volume">Громкость</b></div>
+        <div class="range-wrap"><input type="range" id="volumeRange" min="0" max="100" step="1" /><output id="volumeOut">65%</output></div>
+      </div>
+      <div class="setting-row">
+        <div><b data-i18n="settings.fullscreen">Полноэкранный режим</b><small><kbd>F11</kbd></small></div>
+        <label class="switch"><input type="checkbox" id="fullscreenToggle" /><span></span></label>
+      </div>
+      <div class="setting-row">
+        <div><b data-i18n="settings.duration">Длительность загрузки</b></div>
+        <div class="range-wrap"><input type="range" id="loadingRange" min="3" max="10" step="0.5" /><output id="loadingOut">6.5 с</output></div>
+      </div>
+      <div class="setting-row setting-row--text">
+        <div><b data-i18n="settings.about">О системе</b><small id="aboutText"></small></div>
+        <div class="about-meta"><span data-i18n="settings.version">Версия</span><b id="aboutVersion">1.0.0</b><span data-i18n="settings.dataPath">Данные</span><b id="aboutPath">—</b></div>
+      </div>
+      <button class="plain-button" id="resetBtn" data-i18n="settings.reset">Очистить библиотеку</button>
+    </div>
+  </section>
+
+  <div id="modalRoot"></div>
+  <div id="toasts" class="toasts"></div>
+
+  <script src="data.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
